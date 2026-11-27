@@ -27,10 +27,10 @@ const SENATORS = [
     name: "Kirk Cullimore",
     district: "SD-19",
     districtName: "",
-    status: "current",
+    status: "former",
     yearStart: null,
-    yearEnd: null,
-    role: "Senate Majority Leader",
+    yearEnd: 2026,
+    role: "Senate Majority Leader; lost Nov. 3, 2026 to Shana Anderson (term ends Dec. 31, 2026)",
     summary: "President of a state-regulated insurance company, disclosed 91 days late. An apparent board seat on the innovation institute he helped create — and helped exempt from public records law. His own campaign has paid one operative nearly $79,000.",
     tags: ["Sentinel Security Life", "Nucleus Institute", "Irish Elk LLC", "Confirmation Committee"],
     href: "kirk-cullimore.html"
