@@ -372,6 +372,28 @@
 footer.site-footer+.hb-foot{margin-top:0}
 .hbx-shelfwrap+footer.site-footer{margin-top:0}
 </style>
+<style id="hive-jump-related">
+details.jumpfold{background:#FAF6EC;border-bottom:1px solid #e3dccb}
+details.jumpfold>summary{list-style:none;cursor:pointer}
+details.jumpfold>summary::-webkit-details-marker{display:none}
+details.jumpfold>summary .wrap{padding-top:12px;padding-bottom:12px}
+details.jumpfold .jump-sum{display:block;font:bold 18px Arial,sans-serif;color:#fff;background:#1b2a4a;padding:12px 16px;border-radius:8px}
+details.jumpfold[open] .jump-sum{border-radius:8px 8px 0 0}
+details.jumpfold nav.jump{display:block;margin:0;padding:0;border:0;background:transparent;position:static}
+details.jumpfold nav.jump .wrap{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+details.jumpfold nav.jump a{background:#D9B45A!important;border:2px solid #D9B45A!important;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif!important;padding:10px 16px!important;border-radius:6px!important;text-decoration:none!important}
+details.jumpfold nav.jump a:hover{background:#E8C878!important}
+.hx-conns{margin:16px 0 4px;border-top:1px solid #e3dccb;padding-top:10px}
+.hx-k{font:700 14px Arial,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#7a5f1c;margin-bottom:8px}
+.hx-conn{margin:0 0 12px}
+.hx-go,.hx-words a{display:inline-block;background:#D9B45A;border:2px solid #D9B45A;color:#14213D!important;font:700 16px Arial,Helvetica,sans-serif;padding:10px 14px;border-radius:6px;text-decoration:none!important;line-height:1.3}
+.hx-go:hover,.hx-words a:hover{background:#E8C878}
+p.hx-why{background:#FAF6EC;color:#14213D;border-left:4px solid #D9B45A;padding:10px 12px;margin:6px 0 0;font-size:17px!important;line-height:1.5}
+.hx-words{margin:16px 0 0}
+details.jumpfold>summary>.jw,details.jumpfold nav.jump>.jw{max-width:1040px;margin:0 auto;padding:12px 20px}
+details.jumpfold nav.jump{margin:0!important;border:0!important}details.jumpfold nav.jump>.jw{display:flex;flex-wrap:wrap;gap:8px;padding-top:0;padding-bottom:16px}
+</style>
+<style>body:has(details.jumpfold) .hbx-jump{display:none!important}details.jumpfold nav.jump{display:block!important;max-width:none!important;padding:0!important}details.jumpfold .jw{max-width:940px!important}.hx-wrapw{max-width:1040px;margin:0 auto;padding:4px 20px 12px}</style>
 </head>
 <body>
 
@@ -391,30 +413,32 @@ footer.site-footer+.hb-foot{margin-top:0}
       <span class="meta-pill">$217,005.41 raised / $126,319.31 spent (2024–2026)</span>
       <span class="meta-pill">18 bills graded · 2 F, 6 D-range, 6 C-range, 4 B-range</span>
     </div>
-    <p class="hbx-dates">Posted Sept. 12, 2026 · Updated Oct. 17, 2026 · Corrected Dec. 27, 2026 (H.B. 540)</p>
+    <p class="hbx-dates">Posted Sept. 12, 2026 · Updated Oct. 17, 2026 · Corrected Dec. 27, 2026 (H.B. 540) · Page look updated Dec. 27, 2026</p>
   </div>
 </header>
 
-<nav class="jump">
-  <a href="#race">The Race</a>
-  <a href="#doers">Doers Network</a>
-  <a href="#sb0230">SB0230</a>
-  <a href="#judicial">Judicial Bills</a>
-  <a href="#network">Legislative Network</a>
-  <a href="#sb0145">SB0145</a>
-  <a href="#sb0235">SB0235</a>
-  <a href="#sb0234">SB0234</a>
-  <a href="#hb0575">HB0575</a>
-  <a href="#hb0591">HB0591</a>
-  <a href="#sb0068">SB0068</a>
-  <a href="#hb0280">HB0280</a>
-  <a href="#hb0017">HB0017</a>
-  <a href="#sjr001">SJR001</a>
-  <a href="#donors">Donor Base</a>
-  <a href="#rubric">Scorecard</a>
-  <a href="#questions">Questions Worth Asking</a>
-  <a href="#sources">Sources</a>
-</nav>
+<details class="jumpfold"><summary><div class="jw"><span class="jump-sum">&#9776; Jump to a section (tap to open)</span></div></summary>
+<nav class="jump" aria-label="Jump to section"><div class="jw">
+<a href="#race">The Race</a>
+<a href="#doers">Doers Network</a>
+<a href="#sb0230">SB0230</a>
+<a href="#judicial">Judicial Bills</a>
+<a href="#network">Legislative Network</a>
+<a href="#sb0145">SB0145</a>
+<a href="#sb0235">SB0235</a>
+<a href="#sb0234">SB0234</a>
+<a href="#hb0575">HB0575</a>
+<a href="#hb0591">HB0591</a>
+<a href="#sb0068">SB0068</a>
+<a href="#hb0280">HB0280</a>
+<a href="#hb0017">HB0017</a>
+<a href="#sjr001">SJR001</a>
+<a href="#donors">Donor Base</a>
+<a href="#rubric">Scorecard</a>
+<a href="#questions">Questions Worth Asking</a>
+<a href="#sources">Sources</a>
+</div></nav>
+</details>
 
 <div class="filter-bar">
   <span class="filter-label">Filter bills:</span>
@@ -436,7 +460,7 @@ footer.site-footer+.hb-foot{margin-top:0}
 <h2>1. The Race</h2>
 <p>Brammer was chosen by convention delegates to fill Senate District 21 after Mike Kennedy's departure, then ran and won in 2024. Seth Stewart, who had originally filed for this seat, withdrew in March 2026 to pursue a federal congressional race, leaving a two-person Republican primary between Brammer and Kelly Smith, a Cedar Hills City Council member and retired educator. Brammer won that June 23 primary and goes into the general election against Kandee Myers (Americans Elect) and Wayne Woodfield (Forward Party).</p>
 <div class="callout-box">
-<p><strong>A PAC formed over judicial independence funded his primary opponent.</strong> Smith's signature-gathering was paid for by the "Checks and Balances PAC" (also filing as "Rule of Law PAC") — a group whose own stated purpose is defending an independent judiciary in Utah. Smith received $14,627.99 in in-kind signature-gathering plus $8,000 cash from this PAC, out of roughly $65,000 she raised total. The same PAC also funded a signature-gathering effort for Scott Stephenson, the primary opponent of Rep. Jordan Teuscher — Teuscher being HB0366's own House chief sponsor, a bill documented in this file's Judicial Bills section. Brammer and Teuscher jointly asked the Lt. Governor's office to investigate the PAC over late disclosure filings; it was fined $1,000 in June 2026. Brammer's own reports, meanwhile, contain 17 deleted transaction entries — worth keeping in view for balance rather than scrutinizing only the PAC that opposed him.</p>
+<p><strong>A PAC formed over judicial independence funded his primary opponent.</strong> Smith's signature-gathering was paid for by the "Checks and Balances PAC" (also filing as "Rule of Law PAC") — a group whose own stated purpose is defending an independent judiciary in Utah. Smith received $14,627.99 in in-kind signature-gathering plus $8,000 cash from this PAC, out of roughly $65,000 she raised total. The same PAC also funded a signature-gathering effort for Scott Stephenson, the primary opponent of Rep. Jordan Teuscher — Teuscher being HB0366's own House primary sponsor, a bill documented in this file's Judicial Bills section. Brammer and Teuscher jointly asked the Lt. Governor's office to investigate the PAC over late disclosure filings; it was fined $1,000 in June 2026. Brammer's own reports, meanwhile, contain 17 deleted transaction entries — worth keeping in view for balance rather than scrutinizing only the PAC that opposed him.</p>
 </div>
 <p>Myers, a real estate broker running as an independent-minded "Americans Elect" candidate, reported $17,807.66 raised — roughly $15,000 of it from her own household (a $10,000 contribution from her husband plus $5,000 in self-contributions) — against $12,537.78 spent. Her expenditures include several gifts to civic and voter-education groups (Mormon Women for Ethical Government, the League of Women Voters, the Women's Democratic Club of Utah, and the Utah County Democratic Party), a pattern that leans toward Democratic-aligned civic organizations despite her non-major-party registration.</p>
 
@@ -453,6 +477,10 @@ footer.site-footer+.hb-foot{margin-top:0}
 <p>Brammer's campaign received $7,000 from the Doers Network — $2,000 on April 27, 2026, and $5,000 on June 4, 2026 — from a Delaware-registered entity that has separately funded other Utah candidates and bill sponsors documented elsewhere in this project.</p>
 <div class="callout-box">
 <p><strong>The lead fact:</strong> Brady's wife, Nicki Brammer, is listed on the Doers Network's own website as its Utah County Board Chair. Her household's connection to the organization's leadership is not disclosed alongside the $7,000 the group gave to her husband's campaign.</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/pac/weber-hive-doers-network.html#:~:text=His%20spouse%20chairs%20the%20Utah%20County%20board">The Doers Network: who runs it and who got money &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> Same group. That page lists its leaders, its endorsements and the candidates it paid.</p></div>
+</div>
+
 </div>
 <p>Nicki Brammer separately ran for and won a seat on the Aspen Peaks School District Board (Seat 3, representing Highland and Lehi), taking office in January 2026. Her own campaign finance report shows $3,550 raised, of which $3,500 — 98.6% — came directly from the Brammer household: $1,500 loaned by Nicki herself and $2,000 contributed by Brady.</p>
 </section>
@@ -461,7 +489,7 @@ footer.site-footer+.hb-foot{margin-top:0}
 <details class="bill-card" data-grade="C">
 <summary class="bill-summary">
   <span class="bill-summary-text">3. SB0230, Consumer Credit Amendments
-    <span class="bill-summary-sub">Chief sponsor · Signed into law, effective 5/6/2026 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
+    <span class="bill-summary-sub">Primary sponsor · Signed into law, effective 5/6/2026 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
   </span>
   <span class="bill-summary-right">
     <span class="grade-badge grade-c" title="Overall grade">C+</span>
@@ -540,7 +568,7 @@ footer.site-footer+.hb-foot{margin-top:0}
 <details class="bill-card" data-grade="F">
 <summary class="bill-summary">
   <span class="bill-summary-text">SJR005, Rules of Civil Procedure (Business and Chancery Court / District Court Panel)
-    <span class="bill-summary-sub">Chief sponsor · Passed both chambers, party-line vote, 2/2026 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
+    <span class="bill-summary-sub">Primary sponsor · Passed both chambers, party-line vote, 2/2026 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
   </span>
   <span class="bill-summary-right">
     <span class="grade-badge grade-f" title="Overall grade">F</span>
@@ -548,8 +576,12 @@ footer.site-footer+.hb-foot{margin-top:0}
 </summary>
 <div class="bill-body">
 <p>SJR005 amends the Utah Rules of Civil Procedure. It does two things. First, it lets the Attorney General, the Governor, or the Legislature — and no other party — file notice to pull a pending case away from its assigned judge into a specially convened "district court panel," referencing the same code section as the previously-documented HB392/366 panel mechanism. Once notice is filed, the original judge must transfer the case and can take no further action; parties lose the normal right to disqualify the whole panel or automatically change judges. Second, it creates a mandatory fast-track transfer to the Business and Chancery Court: if requested within 21 days, the district court must transfer the case and may not give any deference to the plaintiff's original choice of forum.</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/Transparency/who-decides-part-2-courts.html#:~:text=A%20month%20later%20H.B.%20366%20rewrote%20the%20rule">How the panel rule changed a month later &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> S.J.R. 5 let three state offices ask for a panel. That paragraph shows what H.B. 366 changed.</p></div>
+</div>
 
-<p>The bill's chief sponsor is Brammer, not merely a floor sponsor as with the other three bills in this cluster. It passed the Senate 21-7-1 (2/12/2026) and the House 54-14-7 (2/13/2026) — in both chambers, every "no" vote matches the Democratic caucus exactly and every "yes" vote is Republican. No Democrat voted for it and no Republican voted against it in either chamber.</p>
+
+<p>The bill's primary sponsor is Brammer, not merely a floor sponsor as with the other three bills in this cluster. It passed the Senate 21-7-1 (2/12/2026) and the House 54-14-7 (2/13/2026) — in both chambers, every "no" vote matches the Democratic caucus exactly and every "yes" vote is Republican. No Democrat voted for it and no Republican voted against it in either chamber.</p>
 
 <table class="rubric">
 <tr><th>Criterion</th><th>Grade</th><th>Basis</th></tr>
@@ -576,7 +608,7 @@ footer.site-footer+.hb-foot{margin-top:0}
   </span>
 </summary>
 <div class="bill-body">
-<p>Paired with HB0392 (same scheme). House chief sponsor is Jordan Teuscher; Brammer is confirmed as Senate sponsor, not merely a floor carrier. This modifies and reenacts the same panel statute SJR005 later operationalized procedurally — the AG, Governor, or Legislature can move a pending constitutional challenge to a specially selected panel mid-litigation, with a $1,500 filing fee for that notice.</p>
+<p>Paired with HB0392 (same scheme). House primary sponsor is Jordan Teuscher; Brammer is confirmed as Senate sponsor, not merely a floor carrier. This modifies and reenacts the same panel statute SJR005 later operationalized procedurally — the AG, Governor, or Legislature can move a pending constitutional challenge to a specially selected panel mid-litigation, with a $1,500 filing fee for that notice.</p>
 <p><strong>The bill's "Constitutional Court" backup provision turns out to be far more developed than a placeholder.</strong> It only activates if a court strikes down the panel scheme — but once triggered, it's a complete, fully-designed replacement court: three judges with exclusive jurisdiction over the identical category of cases, and it automatically pulls in even already-pending district court cases through a 45-day retroactive removal window. A party has no way to transfer a case back out once it lands there. Judges for this court are chosen by a brand-new nominating commission whose all seven members are appointed directly by the governor — no legislator is eligible to serve, and there's no requirement for balance the way ordinary judicial nominating commissions have. Sitting district or appeals judges can serve on it without giving up their existing seat, earning an extra 5% salary for the dual role. In effect, this is an insurance policy: if courts ever invalidate the panel-transfer scheme, a fully governor-selected alternative court instantly takes over the exact same litigation instead.</p>
 <p>Separately, this bill also weakens transparency in a way not previously documented: the originally introduced version would have required the Business and Chancery Court to publish all of its final decisions online. The substitute that passed made this discretionary — the court only publishes a ruling if it decides that ruling is "valuable precedent or in the interest of the public." The court controls what the public gets to see of its own work. The bill also creates an expedited appeal right for challenges to injunctions against state laws, and exempts government defendants — but not private ones — from posting a bond to use it.</p>
 <p>None of this is theoretical — the Legislature used the underlying panel mechanism within weeks of passage, filing notice in March 2026 to move the state's own redistricting case away from the district judge it had been assigned to.</p>
@@ -612,6 +644,10 @@ footer.site-footer+.hb-foot{margin-top:0}
 <div class="bill-body">
 <p>House sponsor is Logan Monson; Brammer is Senate sponsor. <strong>This entry was corrected after reading the full substitute text — two things previously believed about this bill turned out to be wrong.</strong> What's confirmed real: the Judicial Council must build a single public website for searching court records, free for up to 50 searches and downloads a month, and judges and court commissioners must file the same public financial and conflict-of-interest disclosures as elected candidates.</p>
 <p>What's not accurate: the bill does <em>not</em> mandate free live audio streaming or automatic posting of recordings within three days — that was in the originally introduced bill, but this substitute stripped it. What actually passed only requires that a recording be made, then provided if an individual specifically requests it (expedited for parties, fee-eligible for everyone else); whether to make audio freely available going forward was punted to a Judicial Council study due in November 2026. Separately, the bill does not bar retired justices from appearing before their old court — that provision doesn't exist here. <strong>Corrected Dec. 27, 2026:</strong> this page also said the bill limits law firms from hiring a departed judge for two years. That is not in the <a href="https://le.utah.gov/Session/2026/bills/enrolled/HB0540.pdf">final law</a> either. One more wrinkle: registering to use the new court-records website requires disclosing citizenship status, not just identity and address — a real access barrier worth naming.</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/Transparency/utah-judicial-oversight.html#:~:text=A%20staff%20memo%20for%20the%20Judicial%20Council%20on%20H.B.%20540">What the courts were told about free court audio &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> This entry says free audio was taken out. That page covers the courts’ own memo on it.</p></div>
+</div>
+
 
 <table class="rubric">
 <tr><th>Criterion</th><th>Grade</th><th>Basis</th></tr>
@@ -644,7 +680,7 @@ footer.site-footer+.hb-foot{margin-top:0}
 <details class="bill-card" data-grade="C">
 <summary class="bill-summary">
   <span class="bill-summary-text">SB0145, Lobbying Amendments
-    <span class="bill-summary-sub">Chief sponsor · Signed 3/17/2026, effective 5/6/2026 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
+    <span class="bill-summary-sub">Primary sponsor · Signed 3/17/2026, effective 5/6/2026 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
   </span>
   <span class="bill-summary-right">
     <span class="grade-badge grade-c" title="Overall grade">C-</span>
@@ -676,14 +712,18 @@ footer.site-footer+.hb-foot{margin-top:0}
 <details class="bill-card" data-grade="D">
 <summary class="bill-summary">
   <span class="bill-summary-text">SB0235, Governor Compensation Amendments
-    <span class="bill-summary-sub">Chief sponsor (from substitute stage) · Signed 3/18/2026, effective 7/1/2026 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
+    <span class="bill-summary-sub">Primary sponsor (from substitute stage) · Signed 3/18/2026, effective 7/1/2026 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
   </span>
   <span class="bill-summary-right">
     <span class="grade-badge grade-d" title="Overall grade">D</span>
   </span>
 </summary>
 <div class="bill-body">
-<p>This bill did not start as Brammer's, and it did not start about the governor. It was introduced by Sen. Michael McKell as "Attorney General Compensation Amendments," pegging the Attorney General's salary directly to the chief justice of the Supreme Court's total compensation. A substitute changed the chief sponsor to Brammer, retitled the bill "Governor Compensation Amendments," and added the same chief-justice-pegged formula for the governor. By the enrolled version, the original Attorney General provision was dropped entirely — the AG remained at 95% of the governor's salary as before — leaving only the new governor's-salary formula in the final law.</p>
+<p>This bill did not start as Brammer's, and it did not start about the governor. It was introduced by Sen. Michael McKell as "Attorney General Compensation Amendments," pegging the Attorney General's salary directly to the chief justice of the Supreme Court's total compensation. A substitute changed the primary sponsor to Brammer, retitled the bill "Governor Compensation Amendments," and added the same chief-justice-pegged formula for the governor. By the enrolled version, the original Attorney General provision was dropped entirely — the AG remained at 95% of the governor's salary as before — leaving only the new governor's-salary formula in the final law.</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/Bill-Tracker/weber-hive-2026-sb235.html#:~:text=The%20fiscal%20note%20estimates%20%24307%2C400%20a%20year">What the raises cost each year &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> This bill ties the governor’s pay to the chief justice’s. That page has the state’s cost estimate.</p></div>
+</div>
+
 
 <p>Using 2025 compensation figures (the most recent full year, since then-Chief Justice Matthew Durrant held the role for all of 2025): Gov. Spencer Cox's total compensation was $258,818.58. Durrant's was $381,410.88. Pegging the governor's salary to the chief justice's would mean a raise of roughly $122,592 — about 47% more than the governor's current total pay. This passed the same session as SB0134, which gave the governor appointment power over the chief justice position itself; the two bills are not the same mechanism, but they land in the same session and the same pay category.</p>
 
@@ -708,7 +748,7 @@ footer.site-footer+.hb-foot{margin-top:0}
 <details class="bill-card" data-grade="D">
 <summary class="bill-summary">
   <span class="bill-summary-text">SB0234, Rulemaking Amendments
-    <span class="bill-summary-sub">Chief sponsor · Signed into law, effective 5/6/2026 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
+    <span class="bill-summary-sub">Primary sponsor · Signed into law, effective 5/6/2026 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
   </span>
   <span class="bill-summary-right">
     <span class="grade-badge grade-d" title="Overall grade">D</span>
@@ -747,7 +787,7 @@ footer.site-footer+.hb-foot{margin-top:0}
   </span>
 </summary>
 <div class="bill-body">
-<p>Chief sponsor is Rep. Calvin Roberts; Brammer carried it as Senate floor sponsor. The bill bundles several distinct oil-and-gas-industry provisions with an $11.9 million one-time General Fund appropriation to Transportation for road construction.</p>
+<p>Primary sponsor is Rep. Calvin Roberts; Brammer carried it as Senate floor sponsor. The bill bundles several distinct oil-and-gas-industry provisions with an $11.9 million one-time General Fund appropriation to Transportation for road construction.</p>
 <p>It creates a new fast-track permitting scheme for oil and gas "midstream facilities" — pipelines, storage tanks, and processing plants — imposing a mandatory 120-day decision deadline on state regulators across the air-quality, water-quality, and hazardous-substance permitting divisions, extendable unilaterally by only 30 days. It also temporarily cuts the gasoline tax to a fixed rate for the back half of 2026, while raising the tax on alternative fuels (compressed natural gas, liquefied natural gas, hydrogen) from roughly 16.5 cents to a new 21.2-cent baseline — a real asymmetry that favors conventional fuel over clean alternatives.</p>
 <p>The most notable provision is a new quarterly refinery production-reporting requirement. On its face this looks like new oversight, but the reported data is legally classified as a protected record, confidential commercial information, <em>and</em> a trade secret all at once — it can only ever be released in aggregate, cannot be used for regulatory enforcement, price regulation, or any civil or criminal investigation, is not subject to subpoena or discovery in any proceeding, and a court "may not order disclosure." A state employee who discloses it commits a crime. The bill also expands an existing infrastructure tax credit to explicitly cover pipeline construction and refined-hydrocarbon storage in salt caverns.</p>
 <p>Not yet checked against Brammer's donor list for refining or pipeline industry money.</p>
@@ -780,7 +820,7 @@ footer.site-footer+.hb-foot{margin-top:0}
   </span>
 </summary>
 <div class="bill-body">
-<p>This is a sweeping rewrite of Utah nuisance law — 58 code sections affected across three Senate substitutes, all carried by Brammer, who is listed as both floor sponsor and substitute sponsor (the House chief sponsor is Rep. Colin Jack). Its central move: it <strong>abrogates the common-law right to sue over a nuisance</strong> entirely, replacing it with a narrow statutory scheme. Going forward, only the Attorney General may still bring a common-law nuisance claim — and only where there is "substantial ongoing harm to a significant number of the citizens of Utah," with a report due to the Judiciary Interim Committee every four years starting in 2029 on how that authority has been used.</p>
+<p>This is a sweeping rewrite of Utah nuisance law — 58 code sections affected across three Senate substitutes, all carried by Brammer, who is listed as both floor sponsor and substitute sponsor (the House primary sponsor is Rep. Colin Jack). Its central move: it <strong>abrogates the common-law right to sue over a nuisance</strong> entirely, replacing it with a narrow statutory scheme. Going forward, only the Attorney General may still bring a common-law nuisance claim — and only where there is "substantial ongoing harm to a significant number of the citizens of Utah," with a report due to the Judiciary Interim Committee every four years starting in 2029 on how that authority has been used.</p>
 
 <p>Under the new statutory scheme, a private party suing over a public nuisance must prove "special injury" by clear-and-convincing evidence — and the bill explicitly excludes two categories from counting as special injury: harm to a site's "spiritual, cultural, or emotional significance," and a party's own expenditures made in responding to the nuisance. No class actions are allowed. Government entities that sue can recover only injunctive relief and abatement costs, never damages of any kind, and cannot base their right to sue solely on having spent money responding to the nuisance.</p>
 
@@ -809,7 +849,7 @@ footer.site-footer+.hb-foot{margin-top:0}
 <details class="bill-card" data-grade="B">
 <summary class="bill-summary">
   <span class="bill-summary-text">SJR001, Rules of Evidence Concerning Crimes or Other Acts
-    <span class="bill-summary-sub">Chief sponsor · Judiciary Interim Committee recommended 10-2-4 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
+    <span class="bill-summary-sub">Primary sponsor · Judiciary Interim Committee recommended 10-2-4 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
   </span>
   <span class="bill-summary-right">
     <span class="grade-badge grade-b" title="Overall grade">B+</span>
@@ -843,7 +883,7 @@ footer.site-footer+.hb-foot{margin-top:0}
   </span>
 </summary>
 <div class="bill-body">
-<p>Also included for balance. Chief sponsor is Rep. Jefferson Burton; Brammer carried it as Senate floor sponsor. It targets a well-known construction-industry fraud pattern: subcontractors falsely claiming "zero estimated exposure" workers' compensation policies to avoid paying premiums — a practice that can leave real workers without coverage if they're injured on the job. The bill requires a signed, fraud-warning attestation for any such policy, requires subcontractors on public projects to disclose their employee lists and zero-exposure status to the general contractor and property owner, requires those records be kept for three years and shared with the state on request, and makes noncompliance grounds for license discipline. A genuine anti-fraud, worker-protection measure with no donor or power-transfer connection found.</p>
+<p>Also included for balance. Primary sponsor is Rep. Jefferson Burton; Brammer carried it as Senate floor sponsor. It targets a well-known construction-industry fraud pattern: subcontractors falsely claiming "zero estimated exposure" workers' compensation policies to avoid paying premiums — a practice that can leave real workers without coverage if they're injured on the job. The bill requires a signed, fraud-warning attestation for any such policy, requires subcontractors on public projects to disclose their employee lists and zero-exposure status to the general contractor and property owner, requires those records be kept for three years and shared with the state on request, and makes noncompliance grounds for license discipline. A genuine anti-fraud, worker-protection measure with no donor or power-transfer connection found.</p>
 
 <table class="rubric">
 <tr><th>Criterion</th><th>Grade</th><th>Basis</th></tr>
@@ -870,7 +910,7 @@ footer.site-footer+.hb-foot{margin-top:0}
   </span>
 </summary>
 <div class="bill-body">
-<p>Flagged as needing more legal analysis before it's characterized further, not a settled finding. Chief sponsor is Rep. Anthony Loubet; Brammer carried it as Senate floor sponsor. It replaces Utah's existing three-part "bad faith" test for awarding attorney fees — which required proving a losing party lacked an honest belief in their position, intended to take unconscionable advantage, or intended to hinder or defraud — with a simpler, uniformly-worded standard applied across six different statutes at once: fees may be awarded if a claim, defense, or request for a new trial was brought "to harass, cause unreasonable delay, needlessly increase the cost of litigation, or abuse the judicial process." This touches dog-attack arbitration, uninsured/underinsured motorist arbitration, motor vehicle accident arbitration, mechanics-lien disputes, general civil actions, and small-claims appeals.</p>
+<p>Flagged as needing more legal analysis before it's characterized further, not a settled finding. Primary sponsor is Rep. Anthony Loubet; Brammer carried it as Senate floor sponsor. It replaces Utah's existing three-part "bad faith" test for awarding attorney fees — which required proving a losing party lacked an honest belief in their position, intended to take unconscionable advantage, or intended to hinder or defraud — with a simpler, uniformly-worded standard applied across six different statutes at once: fees may be awarded if a claim, defense, or request for a new trial was brought "to harass, cause unreasonable delay, needlessly increase the cost of litigation, or abuse the judicial process." This touches dog-attack arbitration, uninsured/underinsured motorist arbitration, motor vehicle accident arbitration, mechanics-lien disputes, general civil actions, and small-claims appeals.</p>
 <p>It isn't yet clear which way this cuts — it could make bad-faith fee awards easier to win (a more objective, conduct-based test) or harder (it drops the "honest belief" inquiry into a losing party's own state of mind). What is worth flagging: Brammer's donor list already includes a cluster of personal-injury law firms whose core practice is exactly the kind of motor-vehicle arbitration this bill governs — a real donor-industry overlap, even without a clear read yet on who the standard change actually favors.</p>
 
 <table class="rubric">
@@ -898,7 +938,7 @@ footer.site-footer+.hb-foot{margin-top:0}
   </span>
 </summary>
 <div class="bill-body">
-<p>Also included for balance. Chief sponsor is Rep. A. Cory Maloy; Brammer carried it as Senate sponsor. It lets an applicant request a "Federally Recognized Tribal Member" notation on their Utah driver license or ID — the substitute changed this wording from the originally proposed "Native American" to more precise, official terminology — based on documentation like a tribal ID, a certificate of Indian blood, or a Bureau of Indian Affairs birth affidavit. The notation cannot identify which specific tribe the person belongs to. The state appropriated $192,900 to update the Driver License Division's systems to accommodate it. A straightforward, uncontroversial accommodation bill with no donor or power-transfer connection.</p>
+<p>Also included for balance. Primary sponsor is Rep. A. Cory Maloy; Brammer carried it as Senate sponsor. It lets an applicant request a "Federally Recognized Tribal Member" notation on their Utah driver license or ID — the substitute changed this wording from the originally proposed "Native American" to more precise, official terminology — based on documentation like a tribal ID, a certificate of Indian blood, or a Bureau of Indian Affairs birth affidavit. The notation cannot identify which specific tribe the person belongs to. The state appropriated $192,900 to update the Driver License Division's systems to accommodate it. A straightforward, uncontroversial accommodation bill with no donor or power-transfer connection.</p>
 
 <table class="rubric">
 <tr><th>Criterion</th><th>Grade</th><th>Basis</th></tr>
@@ -925,7 +965,7 @@ footer.site-footer+.hb-foot{margin-top:0}
   </span>
 </summary>
 <div class="bill-body">
-<p>Also included for balance. Chief sponsor is Rep. Grant Amjad Miller; Brammer carried it as Senate floor sponsor. It extends the sunset date of the Purchasing from Persons with Disabilities Advisory Board — a program requiring state procurement units to preferentially buy goods and services, up to $5 million a year, from "community rehabilitation programs" that employ people with severe disabilities — from 2026 out to 2036. It also adds a new annual reporting requirement to the Government Operations Interim Committee starting in 2027, covering contract counts, revenue, the number of disabled employees, and success metrics. A genuinely positive program-continuation and accountability bill, with no donor or power-transfer connection found.</p>
+<p>Also included for balance. Primary sponsor is Rep. Grant Amjad Miller; Brammer carried it as Senate floor sponsor. It extends the sunset date of the Purchasing from Persons with Disabilities Advisory Board — a program requiring state procurement units to preferentially buy goods and services, up to $5 million a year, from "community rehabilitation programs" that employ people with severe disabilities — from 2026 out to 2036. It also adds a new annual reporting requirement to the Government Operations Interim Committee starting in 2027, covering contract counts, revenue, the number of disabled employees, and success metrics. A genuinely positive program-continuation and accountability bill, with no donor or power-transfer connection found.</p>
 
 <table class="rubric">
 <tr><th>Criterion</th><th>Grade</th><th>Basis</th></tr>
@@ -948,14 +988,14 @@ footer.site-footer+.hb-foot{margin-top:0}
 <details class="bill-card" data-grade="D">
 <summary class="bill-summary">
   <span class="bill-summary-text">SB0068, Disability Litigation Amendments
-    <span class="bill-summary-sub">Chief sponsor · Signed 3/23/2026, sunsets 7/1/2031 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
+    <span class="bill-summary-sub">Primary sponsor · Signed 3/23/2026, sunsets 7/1/2031 · <span class="toggle-hint closed-only">tap to expand</span><span class="toggle-hint open-only">tap to collapse</span></span>
   </span>
   <span class="bill-summary-right">
     <span class="grade-badge grade-d" title="Overall grade">D</span>
   </span>
 </summary>
 <div class="bill-body">
-<p>Brammer is chief sponsor; House floor sponsor is Nelson Abbott. The bill creates a new civil right of action letting a business sued over an inaccessible website — under the Americans with Disabilities Act — countersue whoever filed that suit, if a judge finds the lawsuit was "abusive": defined as primarily seeking a payout rather than fixing the accessibility problem. A judge weighing that question considers factors including how many similar lawsuits the same filer has brought, whether the filer is a Utah resident or licensed to practice here, and whether the case was filed somewhere that makes it hard for the business to defend itself. There's a rebuttable presumption the suit was abusive if the business made a good-faith attempt to fix the problem within 30 days of notice, or actually fixed it within 90 days. If a court finds the suit abusive, it can award the business its attorney fees, punitive damages, and sanctions against the filer — capped at three times the fee award. The state Attorney General can also bring this action on a business's behalf.</p>
+<p>Brammer is primary sponsor; House floor sponsor is Nelson Abbott. The bill creates a new civil right of action letting a business sued over an inaccessible website — under the Americans with Disabilities Act — countersue whoever filed that suit, if a judge finds the lawsuit was "abusive": defined as primarily seeking a payout rather than fixing the accessibility problem. A judge weighing that question considers factors including how many similar lawsuits the same filer has brought, whether the filer is a Utah resident or licensed to practice here, and whether the case was filed somewhere that makes it hard for the business to defend itself. There's a rebuttable presumption the suit was abusive if the business made a good-faith attempt to fix the problem within 30 days of notice, or actually fixed it within 90 days. If a court finds the suit abusive, it can award the business its attorney fees, punitive damages, and sanctions against the filer — capped at three times the fee award. The state Attorney General can also bring this action on a business's behalf.</p>
 <p>This deserves a fair reading on both sides. "Drive-by" ADA website lawsuits filed mainly to extract quick settlements are a real, well-documented problem nationally, and this bill's target isn't invented. But private lawsuits are also the main practical way ADA website accessibility gets enforced at all — there's no government agency that proactively inspects business websites for compliance. A law that lets businesses countersue for punitive damages, where filing multiple similar suits counts as evidence of bad intent, risks discouraging legitimate accessibility advocacy — including from the specialist advocates and attorneys who file repeatedly precisely because violations are so widespread. Not yet checked against Brammer's donor list for business-association money.</p>
 
 <table class="rubric">
@@ -986,7 +1026,7 @@ footer.site-footer+.hb-foot{margin-top:0}
   </span>
 </summary>
 <div class="bill-body">
-<p>Chief sponsor is Rep. James Dunnigan; Brammer is confirmed as Senate floor sponsor on the enrolled bill. It's a comprehensive rewrite of Utah's 2020 litigation-funding statute, and genuinely two-sided rather than a one-way industry favor.</p>
+<p>Primary sponsor is Rep. James Dunnigan; Brammer is confirmed as Senate floor sponsor on the enrolled bill. It's a comprehensive rewrite of Utah's 2020 litigation-funding statute, and genuinely two-sided rather than a one-way industry favor.</p>
 <p>On the consumer-protective side, it extends the rescission period on consumer legal-funding agreements from five to ten business days, bans referral-fee relationships between attorneys and funders, bars funders from directing or controlling a plaintiff's litigation decisions, protects consumer-funder attorney communications from discovery, makes funders jointly and severally liable for adverse cost awards against the consumer, and bans funding arrangements with foreign entities of concern.</p>
 <p>On the insurer-favorable side — and this is the piece that matches a recognized national insurance-industry priority — it requires automatic disclosure of any commercial litigation-funding agreement to the opposing party without a discovery request, and makes those agreements admissible as evidence at trial. Brammer's donor list includes CIGNA, American Property and Casualty, and Regence, all of which have a direct interest in exactly this kind of disclosure-and-admissibility rule.</p>
 
@@ -1018,7 +1058,11 @@ footer.site-footer+.hb-foot{margin-top:0}
   </span>
 </summary>
 <div class="bill-body">
-<p>Chief sponsor is Rep. Doug Welton; Brammer is Senate sponsor. This one is a genuine loophole swap, not the removal it first looked like. A narrow existing exception had let a Public Infrastructure District board hold one meeting a year outside its own boundaries — planning or education purposes only, with no votes or final action allowed. This bill replaces that narrow exception with a much broader one: PID meetings may now be held anywhere "within the boundaries of the entity that created the PID" — with no limit on how often, no restriction on purpose, and no ban on taking final action or votes there.</p>
+<p>Primary sponsor is Rep. Doug Welton; Brammer is Senate sponsor. This one is a genuine loophole swap, not the removal it first looked like. A narrow existing exception had let a Public Infrastructure District board hold one meeting a year outside its own boundaries — planning or education purposes only, with no votes or final action allowed. This bill replaces that narrow exception with a much broader one: PID meetings may now be held anywhere "within the boundaries of the entity that created the PID" — with no limit on how often, no restriction on purpose, and no ban on taking final action or votes there.</p>
+<div class="hx-conns"><div class="hx-k">Related story: tap to go straight to the paragraph</div>
+<div class="hx-conn"><a class="hx-go" href="https://weber-county-hive.github.io/bait-and-switch/weber-hive-bait-and-switch-part-2.html#:~:text=removed%20a%20narrow%20PID%20board">H.B. 17: the old meeting rule and the new one &rarr;</a><p class="hx-why"><b>Why it’s connected:</b> Same bill. That page compares the wording line by line.</p></div>
+</div>
+
 <p>The problem is that a PID's creating entity — usually a city or county — is typically far larger than the PID itself. For any PID created by an entire county, this means the board can now hold meetings, including ones with binding votes, anywhere in that county rather than where the district's own residents actually live. The bill passed unanimously at every stage of the process, and nobody raised this on the record.</p>
 
 <table class="rubric">
@@ -1069,7 +1113,7 @@ footer.site-footer+.hb-foot{margin-top:0}
 <tr><td>SB0230, Consumer Credit Amendments</td><td class="grade">C+</td><td>Donor overlap documented, but the bill itself is genuinely pro-consumer.</td></tr>
 <tr><td>SB0233, Judicial Performance Evaluation Amendments</td><td class="grade">C-</td><td>New reversal-rate metric for judges lands in the same session the state gained tools to redirect cases; commissioner votes newly shielded from disclosure.</td></tr>
 <tr><td>SJR005, Rules of Civil Procedure (Panel Transfer / Business Court)</td><td class="grade">F</td><td>Concentrates case-transfer power in the majority party's own offices; passed on a straight party-line vote.</td></tr>
-<tr><td>HB0366, Judicial Modifications</td><td class="grade">F</td><td>Chief sponsor Senate role confirmed; the "Constitutional Court" backup is a fully governor-appointed shadow court, not a placeholder — plus a separate rollback making Business/Chancery Court publication discretionary.</td></tr>
+<tr><td>HB0366, Judicial Modifications</td><td class="grade">F</td><td>Primary sponsor Senate role confirmed; the "Constitutional Court" backup is a fully governor-appointed shadow court, not a placeholder — plus a separate rollback making Business/Chancery Court publication discretionary.</td></tr>
 <tr><td>HB0540, Judicial Transparency and Information Access Amendments</td><td class="grade">C+</td><td>Real court-records database and judge disclosures, but the free-audio promise was stripped in the substitute and a citizenship-status barrier was added.</td></tr>
 <tr><td>SB0145, Lobbying Amendments</td><td class="grade">C-</td><td>Closes a real contingent-fee loophole, but raises gift-disclosure thresholds and creates a new university-event carve-out.</td></tr>
 <tr><td>SB0235, Governor Compensation</td><td class="grade">D</td><td>Sponsor and subject both changed via substitute; results in a substantial, unexplained raise.</td></tr>
